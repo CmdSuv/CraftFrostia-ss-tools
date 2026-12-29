@@ -1,0 +1,62 @@
+========================================================================
+LİSANS VE TELİF HAKKI BİLDİRİMİ (LICENSE & COPYRIGHT NOTICE)
+========================================================================
+Telif Hakkı (c) 2026 Omar Yiğitcan Mengü
+Yazar      : Omar Yiğitcan Mengü
+Kapsam     : CraftFrostia için özel olarak hazırlanmıştır.
+             Tüm telif ve fikri mülkiyet hakları münhasıran
+             Omar Yiğitcan Mengü'ye aittir.
+
+KULLANIM VE KORUMA KOŞULLARI (BAĞLAYICI METİN):
+
+1. KULLANILABİLİR (İZİN VERİLEN KULLANIM):
+   Bu dokümanlar, başlatıcılar, CraftFrostia Menu.exe ve SS kontrol
+   rehber paketi; Omar Yiğitcan Mengü tarafından yalnızca CraftFrostia
+   için özel olarak hazırlanmıştır. Yalnızca bireysel kullanım ve
+   yetkili CraftFrostia Minecraft sunucu Screenshare (SS) kontrolleri
+   amacıyla kullanılabilir.
+
+2. DEĞİŞTİRİLEMEZ (TÜREV ÇALIŞMA YASAĞI - NoDerivatives):
+   Bu paketteki hiçbir dosya, metin, rehber, tema, logo veya lisans
+   bildirimi değiştirilemez, yeniden düzenlenemez, kısmen veya tamamen
+   başka bir isim/sunucu altında yayınlanamaz ve yazar/telif hakkı
+   sahibi (Omar Yiğitcan Mengü) yerine başka bir kişi veya kurum adı
+   yazılamaz.
+
+3. KOPYALANAMAZ VE SATILAMAZ (İZİNSİZ ÇOĞALTMA & TİCARİ YASAK):
+   Bu lisans metni ve paket içeriği izinsiz kopyalanamaz, başka
+   projelere veya sunuculara aktarılamaz, satılamaz, kiralanamaz ya da
+   ücretli paket/hizmet içine dahil edilerek ticari kazanç elde etmek
+   amacıyla kullanılamaz.
+
+4. LİSANS NE OLURSA OLSUN ÇIKARILAMAZ, KOPYALANAMAZ VE DEĞİŞTİRİLEMEZ:
+   Bu lisans ve telif hakkı bildirimi hiçbir koşul altında dosyalardan
+   çıkarılamaz, silinemez, gizlenemez, başka yere kopyalanarak
+   değiştirilemez veya üzerinde tahrifat yapılamaz.
+   - LISANS.txt dosyası NTFS silme/yazma engeli, aktif çekirdek dosya
+     kilidi ve 256 haneli PBKDF2-HMAC-SHA256 ana anahtar koruması
+     altındadır; kilit yalnızca 256 haneli yetkili anahtarı ile
+     açılabilir.
+   - Paket içindeki LISANS.txt, README.md ve tüm REHBER.txt dosyaları
+     hem CraftFrostia Menu.exe hem de tüm .bat / .ps1 başlatıcıları
+     tarafından SHA-256 bütünlük kilidiyle doğrulanır.
+   - Lisans dosyalarının silinmesi veya tek bir bayt dahi değiştirilmesi
+     halinde tüm başlatıcılar fail-closed olarak kilitlenir ve hiçbir
+     aracı çalıştırmaz.
+   - Uygulama içi lisans görüntüleyicisinde metin seçimi, kopyalama
+     (Ctrl+C / Ctrl+A / sağ tık) ve düzenleme devre dışıdır.
+
+5. ÜÇÜNCÜ TARAF YAZILIMLAR NOTU:
+   Bu lisans; Omar Yiğitcan Mengü tarafından CraftFrostia için özel
+   olarak hazırlanan CraftFrostia Menu.exe uygulamasını, rehber
+   metinlerini, anlatımları, komut derlemelerini ve klasör düzenini
+   kapsar. Paket içinde yer alan üçüncü taraf adli bilişim araçları
+   kendi orijinal geliştiricilerinin lisans ve kullanım koşullarına
+   tabidir.
+
+========================================================================
+Telif Hakkı : (c) 2026 Omar Yiğitcan Mengü (Tüm hakları saklıdır)
+Yazar       : Omar Yiğitcan Mengü
+Hazırlanan  : Yalnızca CraftFrostia için yapılmıştır
+KORUMA      : ÇIKARILAMAZ · KOPYALANAMAZ · DEĞİŞTİRİLEMEZ (256-KEY)
+========================================================================

@@ -1,0 +1,6 @@
+*.cfg
+*.layout.local
+Cikti/*
+!Cikti/.gitkeep
+ZORUNLU_KONTROLLER/05_Hollows_Hunter/hollows_hunter.dumps/
+ZORUNLU_OLMAYAN_KONTROLLER/03_Timeline_Explorer/bin/TimelineExplorer/Settings/TLE_settings.xml
